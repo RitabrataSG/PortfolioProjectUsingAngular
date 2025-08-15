@@ -1,0 +1,28 @@
+<div class="container">
+    <div class="row">
+        <!---About me-->
+        <div class="col-lg shadow border m-1">
+            <div class="text-center">
+                <h2>About me</h2>
+                <img src="../../assets/Rito's imaage.png" alt="profile picture" width="256" height="256" class="rounded-circle">
+                <p>I am Ritabrata Sengupta. I have experience in the softwaredevelopment domain. I have a pretty good knowledge of the differenttypes of Python frameworks, like Django, and Java frameworks likespringboot as well as frontend Angular and React. I also worked inmany IDEs like Python IDLE, Jupyter Notebook, VS Code, and EclipseIDE.</p>
+            </div>
+        </div>
+        <!---Feacture Projects-->
+        <div class="col-lg shadow border m-1">
+            <div class="text-center">
+                <h2>Featured Projects</h2>
+                <h4>{{featuredProject.name}}</h4>
+            </div>
+
+            <carousel>
+                <div *ngFor="let picture of featuredProject.pictures">
+                    <slide><img src={{picture}} alt="slide" style="display: block; width: 100%;"></slide>
+                </div>
+            </carousel>
+
+            <p class="mt-2">{{featuredProject.summary}}</p>
+            <p>Visit the Portfoolio section to learn more.</p>
+        </div>
+    </div>
+</div>
